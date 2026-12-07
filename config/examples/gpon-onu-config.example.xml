@@ -1,0 +1,290 @@
+<Config Name="ROOT">
+ <Dir Name="HW_MIB_TABLE">
+  <Value Name="SUPER_NAME" Value="admin"/>
+  <Value Name="SUPER_PASSWORD" Value="REDACTED"/>
+  <Value Name="ELAN_MAC_ADDR" Value="000000000000"/>
+  <Value Name="WLAN_MAC_ADDR" Value="000000000000"/>
+  <Value Name="WAN_PHY_PORT" Value="4"/>
+  <Value Name="HW_RF_TYPE" Value="7"/>
+  <Value Name="HW_WLAN0_TX_POWER_CCK_A" Value="00,00,00,00,00,00,00,00,00,00,00,00,00,00"/>
+  <Value Name="HW_WLAN0_TX_POWER_CCK_B" Value="00,00,00,00,00,00,00,00,00,00,00,00,00,00"/>
+  <Value Name="HW_WLAN0_TX_POWER_HT40_1S_A" Value="00,00,00,00,00,00,00,00,00,00,00,00,00,00"/>
+  <Value Name="HW_WLAN0_TX_POWER_HT40_1S_B" Value="00,00,00,00,00,00,00,00,00,00,00,00,00,00"/>
+  <Value Name="HW_WLAN0_TX_POWER_DIFF_HT40_2S" Value="00,00,00,00,00,00,00,00,00,00,00,00,00,00"/>
+  <Value Name="HW_WLAN0_TX_POWER_DIFF_HT20" Value="00,00,00,00,00,00,00,00,00,00,00,00,00,00"/>
+  <Value Name="HW_WLAN0_TX_POWER_DIFF_OFDM" Value="00,00,00,00,00,00,00,00,00,00,00,00,00,00"/>
+  <Value Name="HW_WLAN0_11N_TSSI1" Value="0"/>
+  <Value Name="HW_WLAN0_11N_TSSI2" Value="0"/>
+  <Value Name="HW_WLAN0_11N_THER" Value="0"/>
+  <Value Name="HW_WLAN0_11N_THER_2" Value="0"/>
+  <Value Name="HW_WLAN0_11N_PA_TYPE" Value="0"/>
+  <Value Name="HW_WLAN0_REG_DOMAIN" Value="1"/>
+  <Value Name="HW_WLAN0_11N_TRSWITCH" Value="0"/>
+  <Value Name="HW_WLAN0_11N_TRSWPAPE_C9" Value="0"/>
+  <Value Name="HW_WLAN0_11N_TRSWPAPE_CC" Value="0"/>
+  <Value Name="HW_ANT_DIVERSITY" Value="0"/>
+  <Value Name="HW_TX_ANT" Value="0"/>
+  <Value Name="HW_CS_THRESHOLD" Value="11"/>
+  <Value Name="HW_CCA_MODE" Value="1"/>
+  <Value Name="HW_PHY_TYPE" Value="0"/>
+  <Value Name="HW_WLAN_LED_TYPE" Value="7"/>
+  <Value Name="BYTE" Value="255"/>
+  <Value Name="WORD" Value="65535"/>
+  <Value Name="DWORD" Value="4294967295"/>
+  <Value Name="INT1" Value="2147483647"/>
+  <Value Name="INT2" Value="-2147483648"/>
+  <Value Name="WIFI_SUPPORT" Value="1"/>
+  <Value Name="HW_SERIAL_NO" Value="XXXXXXXXXXXX"/>
+  <Value Name="HW_FON_KEYWORD" Value="REDACTED"/>
+  <Value Name="HW_WLAN0_11N_XCAP" Value="0"/>
+  <Value Name="HW_WLAN0_11N_XCAP_2" Value="0"/>
+  <Value Name="HW_WLAN0_11N_TARGET_PWR" Value="0"/>
+  <Value Name="HW_WLAN0_COUNTRYCODE" Value="1"/>
+  <Value Name="HW_WLAN1_COUNTRYCODE" Value="1"/>
+  <Value Name="HW_WLAN0_COUNTRYSTR" Value="US"/>
+  <Value Name="HW_WLAN1_COUNTRYSTR" Value="US"/>
+  <Value Name="VS_AUTH_KEY" Value="REDACTED"/>
+  <Value Name="HW_CWMP_MANUFACTURER" Value="GENEXIS"/>
+  <Value Name="HW_CWMP_PRODUCTCLASS" Value="HGU"/>
+  <Value Name="HW_HWVER" Value="C40-210"/>
+  <Value Name="GPON_ONU_MODEL" Value="HGU"/>
+  <Value Name="LAN_SDS_MODE" Value="1"/>
+  <Value Name="PON_MODE" Value="1"/>
+  <Value Name="PON_LED_SPEC" Value="0"/>
+  <Value Name="OUI" Value="00,00,00"/>
+  <Value Name="PORT_REMAPPING" Value="00,01,02,03"/>
+  <Value Name="PON_VENDOR_ID" Value="GNXS"/>
+  <Value Name="GPON_SN" Value="XXXXXXXXXXXX"/>
+  <Value Name="EPON_ONU_MODEL" Value="0000"/>
+  <Value Name="EPON_EXTONU_MODEL" Value="RTKG"/>
+  <Value Name="EPON_SILENT_MODE" Value="1"/>
+ </Dir>
+</Config>
+<Config Name="ROOT">
+ <Dir Name="MIB_TABLE">
+  <Value Name="WAN_MODE" Value="7"/>
+  <Value Name="LAN_IP_ADDR" Value="192.168.101.1"/>
+  <Value Name="LAN_SUBNET" Value="255.255.255.0"/>
+  <Value Name="LAN_ENABLE_IP2" Value="0"/>
+  <Value Name="LAN_IP_ADDR2" Value="192.168.100.1"/>
+  <Value Name="LAN_SUBNET2" Value="255.255.255.0"/>
+  <Value Name="LAN_RIP" Value="0"/>
+  <Value Name="LAN_AUTOSEARCH" Value="0"/>
+  <Value Name="DNS_MODE" Value="0"/>
+  <Value Name="DNS1" Value="0.0.0.0"/>
+  <Value Name="DNS2" Value="0.0.0.0"/>
+  <Value Name="DNS3" Value="0.0.0.0"/>
+  <Value Name="ADSL_MODE" Value="83"/>
+  <Value Name="ADSL_OLR" Value="3"/>
+  <Value Name="USER_NAME" Value="user"/>
+  <Value Name="USER_PASSWORD" Value="REDACTED"/>
+  <Value Name="DEVICE_TYPE" Value="0"/>
+  <Value Name="INIT_LINE" Value="1"/>
+  <Value Name="INIT_SCRIPT" Value="1"/>
+  <Value Name="SNMP_SYS_NAME" Value="PON Bridge"/>
+  <Value Name="VC_AUTOSEARCH" Value="0"/>
+  <Value Name="BR_AGEING_TIME" Value="7200"/>
+  <Value Name="BR_STP_ENABLED" Value="0"/>
+  <Value Name="MP_MODE" Value="4"/>
+  <Value Name="SPC_ENABLED" Value="0"/>
+  <Value Name="SPC_IPTYPE" Value="0"/>
+  <Value Name="MULTI_LINGUAL_STATE" Value="en"/>
+  <Value Name="TFTP_SERVER_ADDR" Value="tftp://0.0.0.0"/>
+  <Value Name="POSIX_TZ_STRING" Value=""/>
+  <Value Name="BOOT_FILENAME" Value=""/>
+  <Value Name="UPNP" Value="0"/>
+  <Value Name="UPNP_EXT_ITF" Value="255"/>
+  <Value Name="SYSLOG_LOG_LEVEL" Value="0"/>
+  <Value Name="SYSLOG_DISPLAY_LEVEL" Value="0"/>
+  <Value Name="SUSER_NAME" Value="admin"/>
+  <Value Name="SUSER_PASSWORD" Value="REDACTED"/>
+  <Value Name="ADSL_TONE" Value="00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00"/>
+  <Value Name="DIRECT_BRIDGE_MODE" Value="1"/>
+  <Value Name="ADSL_HIGH_INP" Value="0"/>
+  <Value Name="SYSLOG" Value="0"/>
+  <Value Name="MAXLOGLEN" Value="16384"/>
+  <Value Name="ADSLDBG" Value="0"/>
+  <Value Name="MIB_ETH_MAC_CTRL" Value="0"/>
+  <Value Name="MIB_WLAN_MAC_CTRL" Value="0"/>
+  <Value Name="SFP_LINK_SPEED" Value="1"/>
+  <Value Name="LOID" Value="user"/>
+  <Value Name="LOID_PASSWD" Value=""/>
+  <Value Name="LOID_OLD" Value="user"/>
+  <Value Name="LOID_PASSWD_OLD" Value=""/>
+  <Value Name="GPON_PLOAM_PASSWD" Value="REDACTED"/>
+  <Value Name="OMCI_DBGLVL" Value="3"/>
+  <Value Name="OMCI_LOGFILE" Value="2"/>
+  <Value Name="OMCI_PORT_TYPE" Value="1"/>
+  <Value Name="DUAL_MGMT_MODE" Value="0"/>
+  <Value Name="OMCI_CUSTOM_BDP" Value="136"/>
+  <Value Name="OMCI_CUSTOM_RDP" Value="0"/>
+  <Value Name="OMCI_CUSTOM_MCAST" Value="0"/>
+  <Value Name="OMCI_CUSTOM_ME" Value="262144"/>
+  <Value Name="OMCI_VENDOR_PRODUCT_CODE" Value="0"/>
+  <Value Name="OMCI_FAKE_OK" Value="0"/>
+  <Value Name="OMCI_VEIP_SLOT_ID" Value="255"/>
+  <Value Name="RTK_IGMP_DBGEN" Value="0"/>
+  <Value Name="RTK_IGMP_DROPV1" Value="0"/>
+  <Value Name="RTK_IGMP_VIDTYPE" Value="0"/>
+  <Value Name="RTK_IGMP_TAGDECISION" Value="0"/>
+  <Value Name="VLAN_CFG_TYPE" Value="1"/>
+  <Value Name="VLAN_MANU_MODE" Value="0"/>
+  <Value Name="VLAN_MANU_TAG_VID" Value="65535"/>
+  <Value Name="VLAN_MANU_TAG_PRI" Value="255"/>
+  <Value Name="OMCI_OLT_MODE" Value="3"/>
+  <Value Name="OMCI_SW_VER1" Value="V1.32AE"/>
+  <Value Name="OMCI_SW_VER2" Value="V1.32AE"/>
+  <Value Name="CUSTOM_OMCI_SW_VER1" Value="V1.32AE"/>
+  <Value Name="CUSTOM_OMCI_SW_VER2" Value="V1.32AE"/>
+  <Value Name="OMCC_VER" Value="128"/>
+  <Value Name="OMCI_TM_OPT" Value="2"/>
+  <Value Name="OMCI_LOGFILE_MASK" Value="4294967295"/>
+  <Value Name="DHCP_PORT_FILTER" Value="0"/>
+  <Value Name="NTP_EXT_ITF" Value="65535"/>
+  <Value Name="FIBER_MODE" Value="0"/>
+  <Value Name="RTK_DEVID_MANUFACTURER" Value="GENEXIS"/>
+  <Value Name="RTK_DEVID_OUI" Value="000000"/>
+  <Value Name="RTK_DEVID_PRODUCTCLASS" Value="533700"/>
+  <Value Name="RTK_DEVINFO_SPECVER" Value=""/>
+  <Value Name="RTK_DEVINFO_SWVER" Value=""/>
+  <Value Name="RTK_DEVINFO_HWVER" Value="C40-210"/>
+  <Value Name="DEVICE_NAME" Value="RTK_GW"/>
+ </Dir>
+ <Dir Name="ATM_VC_TBL"> <!--index=0-->
+  <Value Name="ifIndex" Value="130816"/>
+  <Value Name="VPI" Value="5"/>
+  <Value Name="QoS" Value="0"/>
+  <Value Name="VCI" Value="35"/>
+  <Value Name="PCR" Value="6000"/>
+  <Value Name="SCR" Value="0"/>
+  <Value Name="MBS" Value="0"/>
+  <Value Name="CDVT" Value="0"/>
+  <Value Name="Encap" Value="1"/>
+  <Value Name="NAPT" Value="1"/>
+  <Value Name="ChannelMode" Value="0"/>
+  <Value Name="BridgeType" Value="0"/>
+  <Value Name="pppUser" Value=""/>
+  <Value Name="pppPasswd" Value=""/>
+  <Value Name="pppAuth" Value="0"/>
+  <Value Name="pppACName" Value=""/>
+  <Value Name="pppServiceName" Value=""/>
+  <Value Name="pppConnectType" Value="0"/>
+  <Value Name="pppIdleTime" Value="0"/>
+  <Value Name="enableIGMP" Value="0"/>
+  <Value Name="ChannelAddrType" Value="0"/>
+  <Value Name="RIP" Value="0"/>
+  <Value Name="LocalIPAddr" Value="0.0.0.0"/>
+  <Value Name="RemoteIPAddr" Value="0.0.0.0"/>
+  <Value Name="DefaultGW" Value="0"/>
+  <Value Name="MTU" Value="1500"/>
+  <Value Name="ChannelStatus" Value="1"/>
+  <Value Name="SubnetMask" Value="0.0.0.0"/>
+  <Value Name="Ipunnum" Value="0"/>
+  <Value Name="DNSMode" Value="0"/>
+  <Value Name="DNSV4IPAddr1" Value="0.0.0.0"/>
+  <Value Name="DNSV4IPAddr2" Value="0.0.0.0"/>
+  <Value Name="vlan" Value="0"/>
+  <Value Name="vid" Value="0"/>
+  <Value Name="vprio" Value="0"/>
+  <Value Name="vpass" Value="0"/>
+  <Value Name="itfGroup" Value="0"/>
+  <Value Name="itfGroupNum" Value="0"/>
+  <Value Name="mVid" Value="0"/>
+  <Value Name="cpePppIfIndex" Value="0"/>
+  <Value Name="cpeIpIndex" Value="0"/>
+  <Value Name="WanName" Value=""/>
+  <Value Name="applicationtype" Value="2"/>
+  <Value Name="MacAddr" Value="000000000000"/>
+ </Dir>
+ <Dir Name="SW_PORT_TBL"> <!--index=0-->
+  <Value Name="PVCInterface" Value="65535"/>
+  <Value Name="InterfaceGroup" Value="0"/>
+  <Value Name="PVID" Value="0"/>
+  <Value Name="LinkMode" Value="4"/>
+  <Value Name="VLAN on LAN Enabled" Value="0"/>
+  <Value Name="VLAN on LAN InterfaceGroup" Value="0"/>
+  <Value Name="VID" Value="0"/>
+ </Dir>
+ <Dir Name="SW_PORT_TBL"> <!--index=1-->
+  <Value Name="PVCInterface" Value="65535"/>
+  <Value Name="InterfaceGroup" Value="0"/>
+  <Value Name="PVID" Value="1"/>
+  <Value Name="LinkMode" Value="4"/>
+  <Value Name="VLAN on LAN Enabled" Value="0"/>
+  <Value Name="VLAN on LAN InterfaceGroup" Value="0"/>
+  <Value Name="VID" Value="0"/>
+ </Dir>
+ <Dir Name="SW_PORT_TBL"> <!--index=2-->
+  <Value Name="PVCInterface" Value="65535"/>
+  <Value Name="InterfaceGroup" Value="0"/>
+  <Value Name="PVID" Value="2"/>
+  <Value Name="LinkMode" Value="4"/>
+  <Value Name="VLAN on LAN Enabled" Value="0"/>
+  <Value Name="VLAN on LAN InterfaceGroup" Value="0"/>
+  <Value Name="VID" Value="0"/>
+ </Dir>
+ <Dir Name="MAC_BASE_DHCP_TBL">
+ </Dir>
+ <Dir Name="AUTO_PVC_SEARCH_TBL"> <!--index=0-->
+  <Value Name="VPI" Value="0"/>
+  <Value Name="VCI" Value="35"/>
+ </Dir>
+ <Dir Name="AUTO_PVC_SEARCH_TBL"> <!--index=1-->
+  <Value Name="VPI" Value="8"/>
+  <Value Name="VCI" Value="35"/>
+ </Dir>
+ <Dir Name="AUTO_PVC_SEARCH_TBL"> <!--index=2-->
+  <Value Name="VPI" Value="0"/>
+  <Value Name="VCI" Value="43"/>
+ </Dir>
+ <Dir Name="AUTO_PVC_SEARCH_TBL"> <!--index=3-->
+  <Value Name="VPI" Value="0"/>
+  <Value Name="VCI" Value="51"/>
+ </Dir>
+ <Dir Name="AUTO_PVC_SEARCH_TBL"> <!--index=4-->
+  <Value Name="VPI" Value="0"/>
+  <Value Name="VCI" Value="59"/>
+ </Dir>
+ <Dir Name="AUTO_PVC_SEARCH_TBL"> <!--index=5-->
+  <Value Name="VPI" Value="8"/>
+  <Value Name="VCI" Value="43"/>
+ </Dir>
+ <Dir Name="AUTO_PVC_SEARCH_TBL"> <!--index=6-->
+  <Value Name="VPI" Value="8"/>
+  <Value Name="VCI" Value="51"/>
+ </Dir>
+ <Dir Name="AUTO_PVC_SEARCH_TBL"> <!--index=7-->
+  <Value Name="VPI" Value="8"/>
+  <Value Name="VCI" Value="59"/>
+ </Dir>
+ <Dir Name="PPPOE_SESSION_TBL">
+ </Dir>
+ <Dir Name="RIP_TBL">
+ </Dir>
+ <Dir Name="DHCP_RESERVED_IPADDR_TBL">
+ </Dir>
+ <Dir Name="EPON_LLID_TBL"> <!--index=0-->
+  <Value Name="macAddr" Value="0000:0000:0000:0000:0000:0000:0000:0000"/>
+ </Dir>
+ <Dir Name="EPON_LLID_TBL"> <!--index=1-->
+  <Value Name="macAddr" Value="0000:0000:0000:0000:0000:0000:0000:0000"/>
+ </Dir>
+ <Dir Name="EPON_LLID_TBL"> <!--index=2-->
+  <Value Name="macAddr" Value="0000:0000:0000:0000:0000:0000:0000:0000"/>
+ </Dir>
+ <Dir Name="EPON_LLID_TBL"> <!--index=3-->
+  <Value Name="macAddr" Value="0000:0000:0000:0000:0000:0000:0000:0000"/>
+ </Dir>
+ <Dir Name="EPON_LLID_TBL"> <!--index=4-->
+  <Value Name="macAddr" Value="0000:0000:0000:0000:0000:0000:0000:0000"/>
+ </Dir>
+ <Dir Name="EPON_LLID_TBL"> <!--index=5-->
+  <Value Name="macAddr" Value="0000:0000:0000:0000:0000:0000:0000:0000"/>
+ </Dir>
+ <Dir Name="EPON_LLID_TBL"> <!--index=6-->
+  <Value Name="macAddr" Value="0000:0000:0000:0000:0000:0000:0000:0000"/>
+ </Dir>
+ <Dir Name="EPON_LLID_TBL"> <!--index=7-->
+  <Value Name="macAddr" Value="0000:0000:0000:0000:0000:0000:0000:0000"/>
+ </Dir>
+</Config>

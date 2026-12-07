@@ -1,0 +1,5 @@
+# Treat firmware blobs as binary
+*.tar binary
+*.bridge binary
+*.so binary
+*.exe binary

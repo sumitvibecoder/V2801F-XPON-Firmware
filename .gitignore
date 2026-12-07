@@ -1,0 +1,30 @@
+# Secrets / live dumps — never publish
+**/*secret*
+**/*password*
+**/*.key
+**/config.boot
+**/gpon-onu-config-2*.xml
+!**/*.example.xml
+!**/*.example.md
+
+# Local build trees
+**/squashfs-root/
+**/fw_build*/
+*.o
+*.pyc
+__pycache__/
+.venv/
+.tmp/
+/tmp/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Packet captures / OMCI logs with line identifiers
+*.pcap
+*.pcapng
+omcilog*.par
+**/omcilog*/
